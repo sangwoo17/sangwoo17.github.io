@@ -23,9 +23,7 @@
   },
   "contact": {
     "email": "sangwooe@gm.gist.ac.kr",
-    "phone": "+82-10-9058-5246",
-    "location": "Gwangju Institute of Science and Technology (GIST), Republic of Korea",
-    "address": "123 Cheomdangwagi-ro, Buk-gu, Gwangju 61005, Republic of Korea"
+    "location": "Republic of Korea"
   },
   "stats": [
     {
@@ -141,11 +139,11 @@
       },
       {
         "year": "2024",
-        "authors": "Eom, S.; Kim, J.; Jung, E.; Kwon, S.; Hong, S.; Lee, M.; Park, J.; Han, S.",
+        "authors": "Eom, S.; Kim, J.; Jung, E.; Kwon, S. Y.; Hong, Y.; Lee, M.; Park, J. H.; Han, S.",
         "title": "Effects of hydrologic regimes on the loading and spatiotemporal variation of mercury in the microtidal river estuary.",
         "journal": "Marine Pollution Bulletin",
-        "detail": "206, 116703.",
-        "link": "https://www.sciencedirect.com/science/article/abs/pii/S0025326X24005794",
+        "detail": "205, 116602.",
+        "link": "https://doi.org/10.1016/j.marpolbul.2024.116602",
         "figure": "images/publications/mpb_2024_ga.jpg",
         "figureAlt": "Graphical abstract placeholder for the 2024 Marine Pollution Bulletin paper"
       },
@@ -363,23 +361,6 @@
       "year": "2019",
       "title": "8th Asia-Pacific Mercury Monitoring Network Workshop",
       "detail": "Participated in the workshop in Jakarta, Indonesia."
-    }
-  ],
-  "references": [
-    {
-      "name": "Prof. Seunghee Han",
-      "role": "Department of Energy and Environmental Engineering, GIST",
-      "email": "shan@gist.ac.kr"
-    },
-    {
-      "name": "Prof. Asif Qureshi",
-      "role": "Department of Climate Change and Department of Civil Engineering, IIT Hyderabad",
-      "email": "asif@ce.iith.ac.in"
-    },
-    {
-      "name": "Dr. Tae Siek Rhee",
-      "role": "Division of Ocean and Atmospheric Sciences, Korea Polar Research Institute (KOPRI)",
-      "email": "rhee@kopri.re.kr"
     }
   ]
 }
