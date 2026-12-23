@@ -31,7 +31,7 @@
       "label": "Published papers"
     },
     {
-      "value": "14",
+      "value": "13",
       "label": "Conference presentations"
     },
     {
@@ -189,18 +189,18 @@
   },
   "presentations": [
     {
-      "year": "2026",
-      "region": "international",
-      "type": "poster",
-      "venue": "Ocean Sciences Meeting (OSM), Glasgow, Scotland",
-      "title": "Properties of Inflowing Pacific and Atlantic Water Govern Total and Methylated Mercury Profiles in the Arctic Ocean."
-    },
-    {
       "year": "2025",
       "region": "international",
       "type": "oral",
       "venue": "Xiamen Symposium on Marine Environmental Sciences (XMAS), Xiamen, China",
       "title": "Properties of inflowing Pacific and Atlantic water govern Arctic Ocean mercury variability."
+    },
+    {
+      "year": "2024",
+      "region": "international",
+      "type": "oral",
+      "venue": "Asia Oceania Geosciences Society (AOGS) Annual Meeting, Pyeongchang, Republic of Korea",
+      "title": "Influence of Beaufort Gyre on the Spatiotemporal Variation of Total and Methylated Mercury in the Western Arctic Ocean."
     },
     {
       "year": "2024",
@@ -243,13 +243,6 @@
       "type": "oral",
       "venue": "The Korean Society of Oceanography, Gwangju, Republic of Korea",
       "title": "Characteristics of Inflowing Pacific and Atlantic Water Govern Profiles of Total and Methylated Mercury in the Arctic Ocean."
-    },
-    {
-      "year": "2024",
-      "region": "domestic",
-      "type": "oral",
-      "venue": "Asia Oceania Geosciences Society, Pyeongchang, Republic of Korea",
-      "title": "Influence of Beaufort Gyre on the Spatiotemporal Variation of Total and Methylated Mercury in the Western Arctic Ocean."
     },
     {
       "year": "2024",
