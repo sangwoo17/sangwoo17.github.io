@@ -317,7 +317,7 @@ export function render(data) {
           <p class="hero-subtagline hero-affiliation">${formatInlineBreaks(data.site.subtagline)}</p>
           <div class="hero-actions">
             <a class="button-primary" href="mailto:${escapeHtml(data.contact.email)}" data-ga-event="click_email" data-ga-category="contact" data-ga-label="email">Email</a>
-            <a class="button-secondary" href="https://scholar.google.co.kr/citations?user=LRgQOosAAAAJ&hl=en" target="_blank" rel="noreferrer" data-ga-event="click_google_scholar" data-ga-category="profile" data-ga-label="google_scholar">Google Scholar</a>
+            <a class="button-secondary" href="https://scholar.google.com/citations?user=LRgQOosAAAAJ" target="_blank" rel="noreferrer" data-ga-event="click_google_scholar" data-ga-category="profile" data-ga-label="google_scholar">Google Scholar</a>
             <a class="button-secondary" href="Curriculum%20Vitae%20(CV)_Sangwoo%20Eom_.docx" data-ga-event="click_cv" data-ga-category="profile" data-ga-label="cv">Curriculum Vitae</a>
           </div>
         </div>
