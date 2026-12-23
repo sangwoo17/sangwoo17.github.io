@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Sangwoo Eom",
-    "tagline": "Ph.D., Department of Environmental and Energy Engineering,",
+    "tagline": "Ph.D., Department of Environment and Energy Engineering,",
     "subtagline": "Gwangju Institute of Science and Technology (GIST), Republic of Korea",
     "heroSlides": [
       {
@@ -61,9 +61,9 @@
   "education": [
     {
       "period": "2020-2026",
-      "degree": "Integrated Ph.D., Environmental and Energy Engineering",
+      "degree": "Integrated Ph.D., Environment and Energy Engineering",
       "institution": "Gwangju Institute of Science and Technology (GIST), Advisor: Seunghee Han",
-      "detail": ""
+      "detail": "Dissertation: Photochemical and Oceanographic Controls on Mercury Cycling in the Arctic Ocean"
     },
     {
       "period": "2016-2020",
@@ -74,9 +74,9 @@
   ],
   "honors": [
     {
-      "year": "2025",
+      "year": "2025 & 2026",
       "title": "Marine & Fisheries Academic Achievement Generation Support Program",
-      "meta": "Korean Institute of Marine Science & Technology (KIMST)"
+      "meta": "Korea Institute of Marine Science & Technology (KIMST)"
     },
     {
       "year": "2023",
@@ -99,7 +99,7 @@
     {
       "period": "2021-2023",
       "title": "Air-sea exchange, sediment methylation, and ecosystem sources of mercury in the Arctic Ocean",
-      "support": "Korean Institute of Marine Science & Technology (KIMST)",
+      "support": "Korea Institute of Marine Science & Technology (KIMST)",
       "outcome": "Estimated air-sea Hg(0) exchange across sea-ice regimes and first linked photoredox kinetics to DOM composition in Arctic seawater."
     },
     {
